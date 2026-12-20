@@ -336,3 +336,4 @@ PowerShell helpers live in `contracts/scripts`.
   -Admin harpocrates-admin `
   -CredentialRoot YOUR_32_BYTE_HEX
 ```
+
